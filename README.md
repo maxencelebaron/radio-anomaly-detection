@@ -7,7 +7,7 @@
 ## Overview
 
 This project tackles **open-set anomaly detection on radio signals**. A model is trained on
-signal classes 0–5 and must detect at test time whether a signal belongs to an unseen class
+signal classes 0-5 and must detect at test time whether a signal belongs to an unseen class
 (6, 7, or 8). Performance is evaluated in terms of AUC, precision, and recall.
 
 ## Dataset
@@ -30,7 +30,7 @@ Each complex signal is converted into a 64×64 scatter plot image (real vs. imag
 log-scaled and normalized. Anomalies are detected via latent space distance or reconstruction error.
 
 ### Architecture 3  Classifier-based anomaly scoring
-A CNN classifier (3 conv layers + batch norm + ReLU + max pooling, trained on classes 0–5
+A CNN classifier (3 conv layers + batch norm + ReLU + max pooling, trained on classes 0-5
 with data augmentation) is used as a feature extractor. Anomaly scores are computed from
 the classifier output using two metrics:
 - *Mahalanobis distance* in the latent space
