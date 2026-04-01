@@ -1,0 +1,8 @@
+best_model_augmente.pt
+v1.ipynb
+v2.ipynb
+mini_projets.md
+__pycache__/
+*.pyc
+*.pt
+.env
