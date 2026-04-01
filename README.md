@@ -12,8 +12,8 @@ signal classes 0–5 and must detect at test time whether a signal belongs to an
 
 ## Dataset
 
-- *Training set*: 6 signal classes (0–5) at SNR levels 0, 10, 20, 30 dB
-- *Test set*: classes 0–5 (known) + classes 6–8 (anomalies, unseen at training)
+- *Training set*: 6 signal classes (0-5) at SNR levels 0, 10, 20, 30 dB
+- *Test set*: classes 0-5 (known) + classes 6-8 (anomalies, unseen at training)
 
 ## Approaches
 
